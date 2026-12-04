@@ -38,4 +38,4 @@ The four-point signotope axiom is necessary for realizable point sets, but the e
 
 ## License
 
-No software license is included or granted. The source is publicly viewable; all rights are reserved unless the author later provides a license.
+The computational source code in this repository is licensed under the MIT License; see `LICENSE`. The exact-coordinate data and reported results are not separately licensed by this notice.
