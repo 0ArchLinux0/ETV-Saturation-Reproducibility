@@ -1,0 +1,23 @@
+ETV saturation computational results (selected output from the verified source-package run, 2026-12-04 UTC)
+
+Environment recorded in that run: Ubuntu on WSL2; Python 3.14.4; g++ 15.2.0. Machine-identifying and local storage details are intentionally omitted.
+
+Ordered signotope totals, n=3..8:
+  2, 8, 62, 908, 24,698, 1,232,944
+
+Free signotope counts:
+  (5,4,5), n=3..6: 2, 7, 35, 170
+  (6,4,6), n=3..8: 2, 7, 39, 326, 3,651, 47,038
+
+The two C++ enumeration schemes agree on the listed totals. The raw-mask predicate audit separately compares the (5,4,5) and (6,4,6) definitions through six points and classifies their canonical-mask differences.
+
+Exact rational arrangement checks for the displayed coordinates:
+  Nine-point S: no forbidden configuration; 162 infinitesimal directions, all blocked (120 by a 4-cap, 58 by a 6-cup, 112 by a convex 6-gon; blockers can overlap). The full arrangement has 748 regions by both the vertex formula and vertical sweep, with 13 safe insertion cells.
+  Ten-point S union {q}: no forbidden configuration; 1,136 arrangement regions by both counting methods and zero safe insertion cells.
+  Exact Case II chord-orientation regression: PASS.
+  Exact Case IV regression: PASS; the regression checks the omitted b1c branch with slopes 8, 7, and 6.
+
+The finite results establish sat_ETV(5,4,5)=7 and sat_loc(6,4,6)=9. Together with the 10-point saturated example, the global value remains in the interval 9 = sat_loc(6,4,6) <= sat_ETV(6,4,6) <= 10; its exact value is unresolved.
+
+Scope and limitations:
+  The four-point signotope axiom is necessary but not sufficient for realizability by a real point set. Finite enumeration agreement is not a formal proof of implementation correctness. Arrangement conclusions apply to the displayed rational coordinates only. No Lean-kernel proof or independently checked UNSAT certificate is included.

@@ -1,0 +1,3 @@
+# No third-party Python packages are required.
+# Runtime tools: Bash, Python 3 standard library, g++ with C++17 support.
+# GNU coreutils; /usr/bin/time is optional.
